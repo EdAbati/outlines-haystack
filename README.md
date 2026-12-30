@@ -8,6 +8,16 @@
 [![GH Actions Tests](https://github.com/EdAbati/outlines-haystack/actions/workflows/test.yml/badge.svg)](https://github.com/EdAbati/outlines-haystack/actions/workflows/test.yml)
 [![pre-commit.ci status](https://results.pre-commit.ci/badge/github/EdAbati/outlines-haystack/main.svg)](https://results.pre-commit.ci/latest/github/EdAbati/outlines-haystack/main)
 
+> [!WARNING]
+> **This project is no longer maintained and has been archived.**
+>
+> Security issues will not be fixed. Existing releases remain available on PyPI.
+>
+> **Migrating away:**
+>
+> - For structured output with API-based models (OpenAI, Azure, Mistral, ...), use Haystack's built-in chat generators (e.g. [`OpenAIChatGenerator`](https://docs.haystack.deepset.ai/docs/openaichatgenerator)) with the `response_format` parameter. See the [structured output tutorial](https://haystack.deepset.ai/tutorials/28_structured_output_with_openai).
+> - For other use cases (local models, choice generation, ...), you can build a [custom component](https://docs.haystack.deepset.ai/docs/custom-components) and use [`outlines`](https://dottxt-ai.github.io/outlines/latest/) directly inside it.
+
 -----
 
 ## Table of Contents
