@@ -8,6 +8,16 @@
 [![GH Actions Tests](https://github.com/EdAbati/outlines-haystack/actions/workflows/test.yml/badge.svg)](https://github.com/EdAbati/outlines-haystack/actions/workflows/test.yml)
 [![pre-commit.ci status](https://results.pre-commit.ci/badge/github/EdAbati/outlines-haystack/main.svg)](https://results.pre-commit.ci/latest/github/EdAbati/outlines-haystack/main)
 
+> [!WARNING]
+> **This project is no longer maintained and has been archived.**
+>
+> Security issues will not be fixed. Existing releases remain available on PyPI.
+>
+> **Migrating away:**
+>
+> - For structured generation in Haystack pipelines, use [Haystack's built-in generators](https://docs.haystack.deepset.ai/docs/generators) which now support JSON schema and structured output natively.
+> - For direct use of `outlines`, install the [`outlines`](https://dottxt-ai.github.io/outlines/latest/) library and integrate it into your own [custom Haystack component](https://docs.haystack.deepset.ai/docs/custom-components).
+
 -----
 
 ## Table of Contents
