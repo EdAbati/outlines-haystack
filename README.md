@@ -15,8 +15,9 @@
 >
 > **Migrating away:**
 >
-> - For structured generation in Haystack pipelines, use [Haystack's built-in generators](https://docs.haystack.deepset.ai/docs/generators) which now support JSON schema and structured output natively.
-> - For direct use of `outlines`, install the [`outlines`](https://dottxt-ai.github.io/outlines/latest/) library and integrate it into your own [custom Haystack component](https://docs.haystack.deepset.ai/docs/custom-components).
+> - For structured output with API-based models (OpenAI, Azure, Mistral, ...), use Haystack's built-in chat generators (e.g. [`OpenAIChatGenerator`](https://docs.haystack.deepset.ai/docs/openaichatgenerator)) with the `response_format` parameter — see the [structured output tutorial](https://haystack.deepset.ai/tutorials/28_structured_output_with_openai).
+>
+> For other use cases (local models, choice generation, ...), you can build a [custom component](https://docs.haystack.deepset.ai/docs/custom-components) — [`outlines`](https://dottxt-ai.github.io/outlines/latest/) can still be used directly inside it.
 
 -----
 
